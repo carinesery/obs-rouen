@@ -1,5 +1,17 @@
 import Image from "next/image";
 
+/** 
+Structure of the homepage:
+1. Hero banner (photo ciel de Rouen ou accueil de l'observatoire + H1 accroche + CTA Je découvre l'observatoire))
+2. Chiffres clés (dont mention instruments) : Fondé en 1972 · 12 bénévoles · 1 lunette · 1 télescope · 1 soirée par mois
+3. Prochaine ouverture au public 
+4. Prochains événements célestes (3 max)
+5. Je veux observer le ciel ce soir ? (météo + guides)
+6. Dernières publications (3-4 articles)
+7. L'équipe en bref + CTA (Je découvre l'équipe)
+8. CTA Don (Je fais un don)
+*/
+
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
