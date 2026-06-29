@@ -1,16 +1,17 @@
 export default function Header() {
   return (
-    <header>
+    <header className="fixed top-0 left-0 w-full flex z-50">
       <a href="/">
-        <img src="/logo-obs-rouen.png" alt="Logo Observatoire de Rouen" />
+        <img src="/logo-obs-rouen.jpg" alt="Logo Observatoire de Rouen" />
         <span>Observatoire de Rouen</span>
       </a>
       <nav>
-        <ul>
+        <ul className="flex">
           <li><span>Présentation</span>
             <ul>
               <li><a href="/histoire">Histoire</a></li>
               <li><a href="/equipe">Équipe</a></li>
+              <li><a href="/equipment">Equipement</a></li>
             </ul>
           </li>
           <li><span>Événements</span>

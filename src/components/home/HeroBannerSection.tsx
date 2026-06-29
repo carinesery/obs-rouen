@@ -1,3 +1,28 @@
+import Image from 'next/image'
+import Button from "@/components/ui/Button"
+
 export default function HeroBannerSection() {
-  return <section>HeroBannerSection</section>
+  return <section className="relative h-screen w-full">
+
+    <Image
+      src="/benoit-eliot-octopus-1920x960-crop.jpg"
+      alt="Photographie de la ville de Rouen au crépuscule, par Benoit Eliot"
+      fill
+      className="object-cover"
+      loading="eager"
+    />
+    <div className="relative z-10 flex flex-col px-space-4xl py-space-5xl h-full bg-black/20 text-white">
+      <h1 className="text-5xl font-bold mb-6 max-w-6xl">
+        Bienvenue sur le site de l'observatoire de Rouen
+      </h1>
+      <p className="text-l mb-8 max-w-6xl">
+        Depuis 140 ans, des passionnés du ciel se réunissent au cœur de Rouen pour observer et photographier le ciel. Association de bénévoles reconnue d'intérêt général, nous ouvrons nos portes au public chaque premier samedi du mois.
+      </p>
+      <p className="text-l mb-8 max-w-6xl">
+        Rejoignez-nous pour une soirée d'observation ou devenez membre de notre association.</p>
+      <Button href="/histoire" ariaLabel="Histoire">
+        Je découvre l'observatoire
+      </Button>
+    </div>
+  </section>
 }

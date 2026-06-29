@@ -5,6 +5,7 @@ import StatsBar from "@/components/home/StatsBar";
 import UpcomingCelestialEventsSection from "@/components/home/UpcomingCelestialEventsSection";
 import TeamSection from "@/components/home/TeamSection";
 import LatestPostsSection from "@/components/home/LatestPostsSection";
+import ObserveTheSkySection from "@/components/home/ObserveTheSkySection";
 
 /** 
 Structure of the homepage:
@@ -33,6 +34,7 @@ export default function Home() {
       <StatsBar />
       <OpenToPublicSection />
       <UpcomingCelestialEventsSection />
+      <ObserveTheSkySection />
       <LatestPostsSection />
       <TeamSection />
       <DonationSection />

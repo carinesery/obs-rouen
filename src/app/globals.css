@@ -10,6 +10,26 @@
   --color-foreground: var(--foreground);
   --font-title: var(--font-space-grotesk);
   --font-text: var(--font-inter);
+
+  /* Spacing */
+  --spacing-space-xs: 0.5rem;
+  --spacing-space-sm: 1rem;
+  --spacing-space-md: 1.5rem;
+  --spacing-space-lg: 2rem;
+  --spacing-space-xl: 3rem;
+  --spacing-space-2xl: 5rem;
+  --spacing-space-3xl: 7.5rem;
+  --spacing-space-4xl: 10rem;
+  --spacing-space-5xl: 12.5rem;
+
+  /* Palette Observatoire de Rouen */
+  --color-night: #0b0d1a;
+  --color-deep: #1a1040;
+  --color-gold: #c4832a;
+  --color-rose: #d4547a;
+  --color-violet: #6b5aad;
+  --color-snow: #f5f5f5;
+  --color-mist: #a0a8c0;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -25,6 +45,11 @@ body {
   font-family: var(--font-text), Arial, Helvetica, sans-serif;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-title);
 }
