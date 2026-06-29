@@ -1,9 +1,31 @@
+'use client'
+import Image from 'next/image'
+import {useState, useEffect} from 'react'
+
+
 export default function Header() {
+  const [isScrolled, setIsScrolled] = useState(false)
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50)
+    }
+    window.addEventListener("scroll", handleScroll)
+    return () => window.removeEventListener("scroll", handleScroll)
+  }, [])
+
   return (
-    <header className="fixed top-0 left-0 w-full flex z-50">
-      <a href="/">
-        <img src="/logo-obs-rouen.jpg" alt="Logo Observatoire de Rouen" />
-        <span>Observatoire de Rouen</span>
+    <header className={`fixed top-0 left-0 w-full flex place-content-between py-space-sm px-space-lg z-50 transition-colors duration-300 ${isScrolled ? "bg-white text-night" : "bg-transparent text-white"}`}>
+      <a href="/"
+      className="flex items-center place-content-between" w-auto>
+        <Image 
+        src="/logo-obs-rouen-cropped-center.png" 
+        alt="Logo de l'observatoire de Rouen"
+        width={80} 
+        height={80} 
+        className={`${isScrolled ? "" : "invert"}`}/>
+        <span className="m-space-sm"
+        >Observatoire de Rouen</span>
       </a>
       <nav>
         <ul className="flex">
