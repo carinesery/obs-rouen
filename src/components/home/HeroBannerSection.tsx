@@ -11,18 +11,26 @@ export default function HeroBannerSection() {
       className="object-cover"
       loading="eager"
     />
-    <div className="relative z-10 flex flex-col items-start px-space-4xl py-space-5xl h-full bg-black/30 text-snow">
-      <h1 className="text-5xl font-bold mb-6 max-w-6xl">
-        Bienvenue sur le site de l'observatoire astronomique de Rouen
-      </h1>
-      <p className="text-l mb-8 max-w-6xl">
-        Depuis 140 ans, des passionnés du ciel se réunissent au cœur de Rouen pour observer et photographier le ciel. Association de bénévoles reconnue d'intérêt général, nous ouvrons nos portes au public chaque premier samedi du mois.
-      </p>
-      <p className="text-l mb-8 max-w-6xl">
-        Rejoignez-nous pour une soirée d'observation ou devenez membre de notre association.</p>
-      <Button href="/histoire" ariaLabel="Histoire" variant="primary">
-        Je découvre l'observatoire
-      </Button>
+    <div className="relative z-10 h-full bg-black/30 text-snow grid grid-cols-5">
+      <div className="col-span-3 col-start-2 flex flex-col max-w-2xl w-full mx-auto gap-6 pt-space-5xl">
+        <p className="text-mist tracking-widest uppercase text-sm font-normal">
+          Rouen · Depuis 140 ans, l'astronomie pour tous
+        </p>
+        <h1 className="text-4xl font-light mb-4 tracking-tight">
+          Chaque premier samedi du mois, venez observer les étoiles avec nous
+        </h1>
+        {/* <p className="text-l w-full">
+          Ouvert au public chaque premier samedi du mois.<br />
+          Venez observer les étoiles et découvrir l'astronomie avec nous.
+          </p>
+          <p className="text-l">
+          Observations, photographies et ressources pour les passionnés du ciel normand.
+          Rejoignez-nous pour une soirée d'observation ou devenez membre de l'association.
+          </p> */}
+        <Button href="/venir" ariaLabel="Histoire" variant="primary">
+          Je réserve ma place
+        </Button>
+      </div>
     </div>
   </section>
 }

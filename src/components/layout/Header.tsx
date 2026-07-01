@@ -54,8 +54,8 @@ export default function Header() {
             className={`${isScrolled ? "" : "invert"}`} />
           <span>Observatoire astronomique de Rouen</span>
         </a>
-        <nav className="col-span-3 items-center">
-          <ul className="flex justify-center gap-12">
+        <nav className="col-span-3 flex items-center justify-center">
+          <ul className="flex justify-between w-full max-w-2xl"> {/** justify-center gap-12 */}
             <li><button onClick={() => handleClick("presentation")}>Présentation</button>
               {openMenu === "presentation" && (
                 <ul>
